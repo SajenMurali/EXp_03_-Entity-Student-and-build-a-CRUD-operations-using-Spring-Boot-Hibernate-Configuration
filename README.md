@@ -165,3 +165,12 @@ public class DemoApplication {
         SpringApplication.run(DemoApplication.class, args);
     }
 }
+
+## Output
+
+
+<img width="1399" height="1124" alt="ChatGPT Image Sep 14, 2026, 06_12_35 PM" src="https://github.com/user-attachments/assets/31c0ba5b-fd2c-46a9-b535-bf3ac150da04" />
+
+
+## RESULT
+Hence the Crud operations have been implemented successully
